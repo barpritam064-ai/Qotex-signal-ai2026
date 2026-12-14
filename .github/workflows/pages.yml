@@ -27,3 +27,5 @@ jobs:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# Trigger a clean deployment run after Pages setup.
